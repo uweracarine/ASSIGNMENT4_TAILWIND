@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AppFlow – Manage Everything, Effortlessly</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50:  '#f0f4ff',
+              100: '#dde6ff',
+              200: '#c3d0ff',
+              300: '#9db0ff',
+              400: '#7485fd',
+              500: '#5a63f8',
+              600: '#4a44ef',
+              700: '#3d35d5',
+              800: '#322dab',
+              900: '#2d2b87',
+            },
+          },
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui'],
+          },
+        },
+      },
+    }
+  </script>
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <style>
+    /* Subtle animated gradient blob – pure CSS, no JS */
+    @keyframes blob {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      33%       { transform: translate(30px, -20px) scale(1.05); }
+      66%       { transform: translate(-20px, 20px) scale(0.95); }
+    }
+    .blob { animation: blob 8s ease-in-out infinite; }
+    .blob-delay { animation-delay: 3s; }
+  </style>
+</head>
+
+<body class="font-sans bg-white text-gray-900 antialiased overflow-x-hidden">
+
+  <!-- ───────────────────────── NAV ───────────────────────── -->
+  <header class="w-full px-6 py-5 flex items-center justify-between max-w-7xl mx-auto">
+    <!-- Logo -->
+    <a href="#" class="flex items-center gap-2">
+      <div class="w-8 h-8 rounded-lg bg-brand-600 flex items-center justify-center">
+        <svg class="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+        </svg>
+      </div>
+      <span class="text-xl font-bold tracking-tight text-gray-900">AppFlow</span>
+    </a>
+
+    <!-- Desktop nav links -->
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-600">
+      <a href="#" class="hover:text-brand-600 transition-colors">Features</a>
+      <a href="#" class="hover:text-brand-600 transition-colors">Pricing</a>
+      <a href="#" class="hover:text-brand-600 transition-colors">Blog</a>
+      <a href="#" class="hover:text-brand-600 transition-colors">About</a>
+    </nav>
+
+    <!-- CTA buttons -->
+    <div class="flex items-center gap-3">
+      <a href="#" class="hidden sm:inline-block text-sm font-medium text-gray-700 hover:text-brand-600 transition-colors">
+        Sign in
+      </a>
+      <a href="#"
+         class="text-sm font-semibold px-4 py-2 rounded-full bg-brand-600 text-white hover:bg-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-2 transition-all shadow-sm">
+        Get started free
+      </a>
+    </div>
+  </header>
+
+  <!-- ───────────────────────── HERO ───────────────────────── -->
+  <main>
+    <section class="relative overflow-hidden">
+
+      <!-- Background decorative blobs -->
+      <div aria-hidden="true" class="pointer-events-none absolute inset-0 -z-10">
+        <!-- Top-left blob -->
+        <div class="blob absolute -top-32 -left-32 w-96 h-96 rounded-full bg-brand-200 opacity-40 blur-3xl"></div>
+        <!-- Bottom-right blob -->
+        <div class="blob blob-delay absolute -bottom-40 -right-40 w-[28rem] h-[28rem] rounded-full bg-purple-200 opacity-30 blur-3xl"></div>
+        <!-- Subtle grid pattern -->
+        <svg class="absolute inset-0 w-full h-full opacity-[0.03]" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+              <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#6366f1" stroke-width="1"/>
+            </pattern>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#grid)" />
+        </svg>
+      </div>
+
+      <!-- Hero content wrapper -->
+      <div class="max-w-7xl mx-auto px-6 pt-16 pb-24 lg:pt-24 lg:pb-32
+                  flex flex-col-reverse lg:flex-row items-center gap-16 lg:gap-12">
+
+        <!-- ── Left: Text content ── -->
+        <div class="flex-1 text-center lg:text-left max-w-xl mx-auto lg:mx-0">
+
+          <!-- Badge -->
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full
+                      bg-brand-50 border border-brand-200 text-brand-700
+                      text-xs font-semibold uppercase tracking-wide mb-6">
+            <span class="w-2 h-2 rounded-full bg-brand-500 animate-pulse"></span>
+            New · Version 3.0 is live
+          </div>
+
+          <!-- Headline -->
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight text-gray-900">
+            Manage everything,
+            <span class="relative whitespace-nowrap">
+              <span class="relative z-10 text-brand-600">effortlessly.</span>
+              <!-- Underline decoration -->
+              <svg aria-hidden="true" class="absolute -bottom-1 left-0 w-full" viewBox="0 0 300 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2 9.5C60 3.5 150 1 298 9.5" stroke="#a5b4fc" stroke-width="4" stroke-linecap="round"/>
+              </svg>
+            </span>
+          </h1>
+
+          <!-- Supporting description -->
+          <p class="mt-6 text-lg sm:text-xl text-gray-500 leading-relaxed">
+            AppFlow brings your tasks, team, and tools into one beautiful workspace —
+            so you can focus on what actually matters.
+          </p>
+
+          <!-- CTA buttons -->
+          <div class="mt-10 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+            <a href="#"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2
+                      px-7 py-3.5 rounded-full bg-brand-600 text-white font-semibold text-base
+                      hover:bg-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-2
+                      transition-all shadow-lg shadow-brand-200 hover:shadow-brand-300 hover:-translate-y-0.5">
+              Start for free
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+              </svg>
+            </a>
+            <a href="#"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2
+                      px-7 py-3.5 rounded-full border border-gray-200 bg-white text-gray-700 font-semibold text-base
+                      hover:border-brand-300 hover:text-brand-600 focus:outline-none focus:ring-2 focus:ring-brand-400 focus:ring-offset-2
+                      transition-all hover:-translate-y-0.5">
+              <svg class="w-5 h-5 text-brand-500" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+              Watch demo
+            </a>
+          </div>
+
+          <!-- Social proof -->
+          <div class="mt-10 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+            <!-- Avatars -->
+            <div class="flex -space-x-2">
+              <img class="w-8 h-8 rounded-full ring-2 ring-white object-cover"
+                   src="https://i.pravatar.cc/40?img=1" alt="User avatar" />
+              <img class="w-8 h-8 rounded-full ring-2 ring-white object-cover"
+                   src="https://i.pravatar.cc/40?img=2" alt="User avatar" />
+              <img class="w-8 h-8 rounded-full ring-2 ring-white object-cover"
+                   src="https://i.pravatar.cc/40?img=3" alt="User avatar" />
+              <img class="w-8 h-8 rounded-full ring-2 ring-white object-cover"
+                   src="https://i.pravatar.cc/40?img=4" alt="User avatar" />
+              <div class="w-8 h-8 rounded-full ring-2 ring-white bg-brand-100 flex items-center justify-center text-xs font-bold text-brand-700">
+                +9k
+              </div>
+            </div>
+            <!-- Stars + text -->
+            <div class="text-sm text-gray-500">
+              <div class="flex items-center gap-1 justify-center lg:justify-start">
+                <span class="text-yellow-400">★★★★★</span>
+                <span class="font-semibold text-gray-700">4.9</span>
+              </div>
+              <span>Loved by <strong class="text-gray-800">9,000+</strong> teams worldwide</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Right: Phone mockup ── -->
+        <div class="flex-1 flex items-center justify-center relative">
+
+          <!-- Glow behind phone -->
+          <div aria-hidden="true"
+               class="absolute inset-0 flex items-center justify-center">
+            <div class="w-72 h-72 lg:w-96 lg:h-96 rounded-full bg-brand-400 opacity-20 blur-3xl"></div>
+          </div>
+
+          <!-- Floating stat card – top left -->
+          <div class="absolute top-4 -left-4 lg:-left-8 z-20
+                      bg-white rounded-2xl shadow-xl px-4 py-3 flex items-center gap-3
+                      border border-gray-100 animate-bounce"
+               style="animation-duration:3s;">
+            <div class="w-9 h-9 rounded-xl bg-green-100 flex items-center justify-center">
+              <svg class="w-5 h-5 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+              </svg>
+            </div>
+            <div>
+              <p class="text-xs text-gray-400 font-medium">Tasks done</p>
+              <p class="text-sm font-bold text-gray-800">+128 today</p>
+            </div>
+          </div>
+
+          <!-- Floating stat card – bottom right -->
+          <div class="absolute bottom-8 -right-4 lg:-right-8 z-20
+                      bg-white rounded-2xl shadow-xl px-4 py-3 flex items-center gap-3
+                      border border-gray-100"
+               style="animation: blob 5s ease-in-out infinite;">
+            <div class="w-9 h-9 rounded-xl bg-brand-100 flex items-center justify-center">
+              <svg class="w-5 h-5 text-brand-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
+              </svg>
+            </div>
+            <div>
+              <p class="text-xs text-gray-400 font-medium">Productivity</p>
+              <p class="text-sm font-bold text-gray-800">↑ 40% this week</p>
+            </div>
+          </div>
+
+          <!-- Phone frame -->
+          <div class="relative z-10 mx-auto w-[220px] sm:w-[260px] lg:w-[280px]
+                      border-[10px] border-gray-900 rounded-[3rem] shadow-2xl bg-gray-900
+                      ring-1 ring-gray-700">
+            <!-- Notch -->
+            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-24 h-6
+                        bg-gray-900 rounded-b-2xl z-20"></div>
+            <!-- Screen -->
+            <div class="overflow-hidden rounded-[2.3rem] bg-white">
+              <!-- App UI inside phone -->
+              <div class="bg-gradient-to-br from-brand-600 to-purple-600 px-4 pt-10 pb-6">
+                <p class="text-white/70 text-xs font-medium">Good morning 👋</p>
+                <p class="text-white text-lg font-bold mt-0.5">Alex Johnson</p>
+                <!-- Mini progress bar -->
+                <div class="mt-4 bg-white/20 rounded-full h-1.5">
+                  <div class="bg-white rounded-full h-1.5 w-3/4"></div>
+                </div>
+                <p class="text-white/70 text-xs mt-1">75% of weekly goal</p>
+              </div>
+
+              <div class="px-4 py-4 space-y-3">
+                <!-- Task cards -->
+                <div class="flex items-center gap-3 p-2.5 rounded-xl bg-gray-50 border border-gray-100">
+                  <div class="w-7 h-7 rounded-lg bg-brand-100 flex items-center justify-center flex-shrink-0">
+                    <svg class="w-4 h-4 text-brand-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/>
+                    </svg>
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <p class="text-xs font-semibold text-gray-800 truncate">Design review</p>
+                    <p class="text-[10px] text-gray-400">Due today · 2:00 PM</p>
+                  </div>
+                  <span class="text-[10px] font-medium px-2 py-0.5 rounded-full bg-yellow-100 text-yellow-700">In progress</span>
+                </div>
+
+                <div class="flex items-center gap-3 p-2.5 rounded-xl bg-gray-50 border border-gray-100">
+                  <div class="w-7 h-7 rounded-lg bg-green-100 flex items-center justify-center flex-shrink-0">
+                    <svg class="w-4 h-4 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                    </svg>
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <p class="text-xs font-semibold text-gray-800 truncate">Sprint planning</p>
+                    <p class="text-[10px] text-gray-400">Completed · 10:00 AM</p>
+                  </div>
+                  <span class="text-[10px] font-medium px-2 py-0.5 rounded-full bg-green-100 text-green-700">Done</span>
+                </div>
+
+                <div class="flex items-center gap-3 p-2.5 rounded-xl bg-gray-50 border border-gray-100">
+                  <div class="w-7 h-7 rounded-lg bg-purple-100 flex items-center justify-center flex-shrink-0">
+                    <svg class="w-4 h-4 text-purple-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0"/>
+                    </svg>
+                  </div>
+                  <div class="flex-1 min-w-0">
+                    <p class="text-xs font-semibold text-gray-800 truncate">Team standup</p>
+                    <p class="text-[10px] text-gray-400">Tomorrow · 9:00 AM</p>
+                  </div>
+                  <span class="text-[10px] font-medium px-2 py-0.5 rounded-full bg-purple-100 text-purple-700">Upcoming</span>
+                </div>
+
+                <!-- Bottom nav bar -->
+                <div class="flex items-center justify-around pt-2 border-t border-gray-100">
+                  <button class="flex flex-col items-center gap-0.5 text-brand-600">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+                    <span class="text-[9px] font-medium">Home</span>
+                  </button>
+                  <button class="flex flex-col items-center gap-0.5 text-gray-400">
+                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2"/></svg>
+                    <span class="text-[9px] font-medium">Tasks</span>
+                  </button>
+                  <button class="flex flex-col items-center gap-0.5 text-gray-400">
+                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
+                    <span class="text-[9px] font-medium">Chat</span>
+                  </button>
+                  <button class="flex flex-col items-center gap-0.5 text-gray-400">
+                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+                    <span class="text-[9px] font-medium">Profile</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- end right column -->
+
+      </div>
+      <!-- end hero content wrapper -->
+
+      <!-- Trusted by logos strip -->
+      <div class="border-t border-gray-100 py-10 px-6">
+        <div class="max-w-5xl mx-auto text-center">
+          <p class="text-xs font-semibold uppercase tracking-widest text-gray-400 mb-6">
+            Trusted by teams at
+          </p>
+          <div class="flex flex-wrap items-center justify-center gap-x-10 gap-y-4 opacity-40 grayscale">
+            <!-- Simple text-based logos for portability -->
+            <span class="text-xl font-black text-gray-700 tracking-tight">Notion</span>
+            <span class="text-xl font-black text-gray-700 tracking-tight">Stripe</span>
+            <span class="text-xl font-black text-gray-700 tracking-tight">Linear</span>
+            <span class="text-xl font-black text-gray-700 tracking-tight">Vercel</span>
+            <span class="text-xl font-black text-gray-700 tracking-tight">Figma</span>
+            <span class="text-xl font-black text-gray-700 tracking-tight">Loom</span>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+</body>
+</html>
